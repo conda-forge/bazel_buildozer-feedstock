@@ -11,7 +11,7 @@ Summary: Buildozer is a command line tool to rewrite multiple Bazel BUILD files 
 
 Development: https://github.com/bazelbuild/buildtools
 
-Documentation: https://github.com/bazelbuild/buildtools/blob/10.2.0/buildozer/README.md
+Documentation: https://github.com/bazelbuild/buildtools/blob/10.3.0/buildozer/README.md
 
 Current build status
 ====================
